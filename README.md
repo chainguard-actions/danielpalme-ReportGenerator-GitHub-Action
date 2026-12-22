@@ -15,6 +15,7 @@ Hardened by [Chainguard](https://www.chainguard.dev) from the upstream action at
 | 5.6.1 | [`5.6.1`](https://github.com/chainguard-actions/danielpalme-ReportGenerator-GitHub-Action/tree/5.6.1) | [`70c37c4`](https://github.com/danielpalme/ReportGenerator-GitHub-Action/commit/70c37c4d588cff5bf9cf190830c6f01dfcfb884b) | [`HARDENING.md`](https://github.com/chainguard-actions/danielpalme-ReportGenerator-GitHub-Action/blob/5.6.1/HARDENING.md) |
 | 5.6.2 | [`5.6.2`](https://github.com/chainguard-actions/danielpalme-ReportGenerator-GitHub-Action/tree/5.6.2) | [`bda4c92`](https://github.com/danielpalme/ReportGenerator-GitHub-Action/commit/bda4c92e3cde8c572c3ab830ed5caf08ed157460) | [`HARDENING.md`](https://github.com/chainguard-actions/danielpalme-ReportGenerator-GitHub-Action/blob/5.6.2/HARDENING.md) |
 | 5.6.3 | [`5.6.3`](https://github.com/chainguard-actions/danielpalme-ReportGenerator-GitHub-Action/tree/5.6.3) | [`fd404d0`](https://github.com/danielpalme/ReportGenerator-GitHub-Action/commit/fd404d06b34ea07a99ad9bf691bfc0b2cb9fcdb4) | [`HARDENING.md`](https://github.com/chainguard-actions/danielpalme-ReportGenerator-GitHub-Action/blob/5.6.3/HARDENING.md) |
+| 5.6.4 | [`5.6.4`](https://github.com/chainguard-actions/danielpalme-ReportGenerator-GitHub-Action/tree/5.6.4) | [`9535cb1`](https://github.com/danielpalme/ReportGenerator-GitHub-Action/commit/9535cb1281eb2ecd399e00e357c7edeaab0403a7) | [`HARDENING.md`](https://github.com/chainguard-actions/danielpalme-ReportGenerator-GitHub-Action/blob/5.6.4/HARDENING.md) |
 
 ## Privacy
 
