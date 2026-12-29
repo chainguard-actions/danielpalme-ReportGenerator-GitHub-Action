@@ -1,6 +1,16 @@
 {
   "owner": "danielpalme",
   "repo": "ReportGenerator-GitHub-Action",
-  "version": "",
-  "url": "https://github.com/danielpalme/ReportGenerator-GitHub-Action"
+  "version": "5.6.5",
+  "commit_sha": "88efc4cb9f41da9b7607cac7859e842453cf97ff",
+  "url": "https://github.com/danielpalme/ReportGenerator-GitHub-Action",
+  "policy_sha": "374911c4be584df24e6da57af2d990570ef0f859",
+  "test_policy_sha": "843adf9e4b8f85d0c08b27b9d0b09dd094b54702",
+  "test_agent_version": "2",
+  "harden_agent_version": "2",
+  "dist_artifact": {
+    "gcs_uri": "gs://patch-actions-node-artifacts/dist-artifacts/danielpalme/ReportGenerator-GitHub-Action/5.6.5/sha256-fc62b133fb9bc121c9f1f9365818aeabc189520d36ce77abe218aa8d9ac5a92b.tar.gz",
+    "sha256": "fc62b133fb9bc121c9f1f9365818aeabc189520d36ce77abe218aa8d9ac5a92b",
+    "size_bytes": 269431
+  }
 }
